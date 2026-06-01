@@ -1,2 +1,2 @@
-# student-marks-analyzer-
+# student-marks-analyzer
 Analyzing student performance
